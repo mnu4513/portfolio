@@ -47,7 +47,7 @@ export default function Footer() {
 
           {/* Resume Download */}
           <a
-            href="/Resume_Jay_Bhagwan.pdf"
+            href="/Jay_Bhagwan_Resume.pdf"
             download
             className="flex items-center gap-1 hover:text-indigo-600 dark:hover:text-indigo-400"
             aria-label="Download Resume"
